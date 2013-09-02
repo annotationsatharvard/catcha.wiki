@@ -22,3 +22,15 @@ For reaching this configuration you can run the following commands in your shell
      git clone https://github.com/annotationframework/AfShared.git
      git clone https://github.com/annotationframework/AfSecurity.git
      git clone https://github.com/annotationframework/AfPersistence.git
+
+### 3. Generating the WAR file
+
+In order to generate the war file properly you need to position in the root of the project (catcha/Catch) Grails project and to run the following grails instruction:
+
+    grails war
+
+This will generate the war file in the directory Catch/target
+
+### 4. Deploying the war file
+
+Deploy the war file in the webapp directory of Tomcat
