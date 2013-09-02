@@ -25,7 +25,7 @@ For reaching this configuration you can run the following commands in your shell
 
 ### 3. Generating the WAR file
 
-In order to generate the war file properly you need to position in the root of the project (catcha/Catch) Grails project and to run the following grails instruction:
+In order to generate the war file properly you need to position in the root of the main (catcha/Catch) Grails project and to run the following grails instruction:
 
     grails war
 
