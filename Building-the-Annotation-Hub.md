@@ -59,3 +59,5 @@ All the Annotation Hub configurations have been externalized in the file **Catch
 
     # af.node.base.url=http://purl.org/catcha/1/ 
     af.node.base.url=http://localhost:8080/catch/
+
+The **Catch-config.properties** file has to be included in the Tomcat classpath.
