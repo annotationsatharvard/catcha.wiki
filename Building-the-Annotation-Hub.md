@@ -1,7 +1,7 @@
 ### 1. Libraries
 After making sure Java 6 is installed, these are the libraries and tools needed:
 
-** Grails version 2.2.1**
+**Grails version 2.0.3**
 
 Here is the archive of some of the latest Grails distributions: http://grails.org/download/archive/Grails
 
@@ -33,4 +33,29 @@ This will generate the war file in the directory Catch/target
 
 ### 4. Deploying the war file
 
-Deploy the war file in the webapp directory of Tomcat
+Deploy the war file in the webapps directory of Tomcat
+
+### 5. Creating the configuration file
+
+All the Annotation Hub configurations have been externalized in the file **Catch-config.properties** (case sensitive), which content will look similar to the following:
+
+
+    af.shared.name=CATCH-A
+    af.shared.title=CATCH-A, Annotations at Harvard
+
+    af.shared.logo.title=CATCH
+    af.shared.logo.subtitle=Annotation Hub
+
+    af.shared.copyright.label=Annotations @ Harvard 
+    af.shared.copyright.link=http://www.annotations.harvard.edu/
+
+    af.security.initialize.user=true
+    af.security.moderation.user.request=true
+
+    af.node.organization=Massachusetts General Hospital
+    af.node.administrator.name=Dr. Paolo Ciccarese
+    af.node.administrator.email.to=paolo.ciccarese@gmail.com
+    af.node.administrator.email.display=paolo dot ciccarese at gmail.com
+
+    # af.node.base.url=http://purl.org/catcha/1/ 
+    af.node.base.url=http://localhost:8080/catch/
