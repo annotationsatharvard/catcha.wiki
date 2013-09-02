@@ -1,10 +1,10 @@
 In order to build the Annotation Hub it is necessary to replicate the following structure:
 
-root
-* AfShared
-* AfSecurity
-* AfPersistence
-* Catch
+* catcha
+  * AfShared
+  * AfSecurity
+  * AfPersistence
+  * Catch
 
 For reaching this configuration you can run the following commands in the shell:
 
