@@ -8,8 +8,8 @@ root
 
 For reaching this configuration you can run the following commands in the shell:
 
-git clone https://github.com/annotationsatharvard/catcha.git
-cd catcha/
-git clone https://github.com/annotationframework/AfShared.git
-git clone https://github.com/annotationframework/AfSecurity.git
-git clone https://github.com/annotationframework/AfPersistence.git
+     git clone https://github.com/annotationsatharvard/catcha.git
+     cd catcha/
+     git clone https://github.com/annotationframework/AfShared.git
+     git clone https://github.com/annotationframework/AfSecurity.git
+     git clone https://github.com/annotationframework/AfPersistence.git
