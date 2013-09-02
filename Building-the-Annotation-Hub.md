@@ -10,10 +10,10 @@ Here is the archive of some of the latest Grails distributions: http://grails.or
 In order to build the Annotation Hub it is necessary to replicate the following structure:
 
 * catcha
+  * Catch
   * AfShared
   * AfSecurity
   * AfPersistence
-  * Catch
 
 For reaching this configuration you can run the following commands in your shell:
 
