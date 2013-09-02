@@ -6,7 +6,7 @@ In order to build the Annotation Hub it is necessary to replicate the following 
   * AfPersistence
   * Catch
 
-For reaching this configuration you can run the following commands in the shell:
+For reaching this configuration you can run the following commands in your shell:
 
      git clone https://github.com/annotationsatharvard/catcha.git
      cd catcha/
