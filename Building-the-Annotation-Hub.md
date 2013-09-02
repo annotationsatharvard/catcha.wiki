@@ -1,7 +1,7 @@
 ### 1. Libraries
 After making sure Java 6 is installed, these are the libraries and tools needed:
 
-**A) Grails version 2.2.1**
+** Grails version 2.2.1**
 
 Here is the archive of some of the latest Grails distributions: http://grails.org/download/archive/Grails
 
