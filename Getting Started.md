@@ -58,5 +58,3 @@ Claims
 Signature (encoded)
 bUPKYZdt4lHBsnR-8glGEPqWsMwKwAhupl9Q_OHvzdE
 ```
-
-## Call the API
