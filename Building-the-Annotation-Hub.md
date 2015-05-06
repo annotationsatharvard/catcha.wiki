@@ -1,7 +1,8 @@
 ### 1. Dependencies
 Ensure that the following dependencies are installed:
 * Java 7
-* Grails 2.2.5
+* Tomcat 7
+* Grails 2.2.5 (for developers only)
 * MySQL 5.x+ 
 
 It is recommended that you install Grails using GVM (http://gvmtool.net/). However, if you'd prefer to install it manually you can grab a previous release from https://grails.org/download.html.
@@ -26,14 +27,15 @@ $ git clone https://github.com/annotationframework/AfPersistence.git
 ### 3. Generating the WAR file
 
 In order to generate the war file properly you need to position in the root of the main (catcha/Catch) Grails project and to run the following grails instruction:
+```
+grails war
+```
 
-    grails war
-
-This will generate the war file in the directory Catch/target
+This will generate the war file in the directory catcha/target
 
 ### 4. Deploying the war file
 
-Deploy the war file in the webapps directory of Tomcat
+Copy the war file in the webapps directory of Tomcat or use Tomcat Manager to upload the WAR file to your Tomcat instance.
 
 ### 5. Creating the configuration file
 
