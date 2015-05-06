@@ -2,8 +2,9 @@
 After making sure Java 7 is installed, these are the libraries and tools needed:
 * Java 7
 * Grails 2.2.5
+* MySQL 5.x+ 
 
-Here is the archive of some of the latest Grails distributions: http://grails.org/download/archive/Grails
+It is recommended that you install Grails using GVM (http://gvmtool.net/). However, if you'd prefer to install it manually you can grab a previous release from https://grails.org/download.html.
 
 ### 2. Project structure
 
