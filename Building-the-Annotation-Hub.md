@@ -1,5 +1,5 @@
 ### 1. Dependencies
-After making sure Java 7 is installed, these are the libraries and tools needed:
+Ensure that the following dependencies are installed:
 * Java 7
 * Grails 2.2.5
 * MySQL 5.x+ 
