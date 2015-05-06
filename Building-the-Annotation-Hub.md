@@ -39,27 +39,29 @@ Copy the war file in the webapps directory of Tomcat or use Tomcat Manager to up
 
 ### 5. Creating the configuration file
 
-All the Annotation Hub configurations have been externalized in the file **Catch-config.properties** (case sensitive), which content will look similar to the following:
+All the Annotation Hub configurations have been externalized in the file **catch-config.properties** (case sensitive), which content will look similar to the following:
 
+```
+af.shared.name=CATCH-A
+af.shared.title=CATCH-A, Annotations at Harvard
 
-    af.shared.name=CATCH-A
-    af.shared.title=CATCH-A, Annotations at Harvard
+af.shared.logo.title=CATCH
+af.shared.logo.subtitle=Annotation Hub
 
-    af.shared.logo.title=CATCH
-    af.shared.logo.subtitle=Annotation Hub
+af.shared.copyright.label=Annotations @ Harvard 
+af.shared.copyright.link=http://www.annotations.harvard.edu/
 
-    af.shared.copyright.label=Annotations @ Harvard 
-    af.shared.copyright.link=http://www.annotations.harvard.edu/
+af.security.initialize.user=true
+af.security.moderation.user.request=true
 
-    af.security.initialize.user=true
-    af.security.moderation.user.request=true
+af.node.organization=Massachusetts General Hospital
+af.node.administrator.name=Dr. Paolo Ciccarese
+af.node.administrator.email.to=paolo.ciccarese@gmail.com
+af.node.administrator.email.display=paolo dot ciccarese at gmail.com
 
-    af.node.organization=Massachusetts General Hospital
-    af.node.administrator.name=Dr. Paolo Ciccarese
-    af.node.administrator.email.to=paolo.ciccarese@gmail.com
-    af.node.administrator.email.display=paolo dot ciccarese at gmail.com
+# af.node.base.url=http://purl.org/catcha/1/ 
+af.node.base.url=http://localhost:8080/catch/
+```
+    
 
-    # af.node.base.url=http://purl.org/catcha/1/ 
-    af.node.base.url=http://localhost:8080/catch/
-
-The **Catch-config.properties** file has to be included in the Tomcat classpath.
+The **catch-config.properties** file has to be included in the Tomcat classpath.
