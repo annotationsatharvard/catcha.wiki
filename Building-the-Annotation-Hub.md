@@ -1,4 +1,6 @@
-### 1. Dependencies
+# Installation 
+
+## Dependencies
 Ensure that the following dependencies are installed:
 * Java 7
 * Tomcat 7
@@ -7,7 +9,7 @@ Ensure that the following dependencies are installed:
 
 It is recommended that you install Grails using GVM (http://gvmtool.net/). However, if you'd prefer to install it manually you can grab a previous release from https://grails.org/download.html.
 
-### 2. Project structure
+## Project structure
 
 In order to build the Annotation Hub it is necessary to replicate the following structure:
 
@@ -24,20 +26,20 @@ $ git clone https://github.com/annotationframework/AfSecurity.git
 $ git clone https://github.com/annotationframework/AfPersistence.git
 ```
 
-### 3. Generating the WAR file
+## Generate the WAR file
 
 In order to generate the war file properly you need to position in the root of the main (catcha/Catch) Grails project and to run the following grails instruction:
 ```
-grails war
+grails prod war
 ```
 
 This will generate the war file in the directory catcha/target
 
-### 4. Deploying the war file
+## Deploy the application
 
 Copy the war file in the webapps directory of Tomcat or use Tomcat Manager to upload the WAR file to your Tomcat instance.
 
-### 5. Creating the configuration file
+## Configure the application
 
 All the Annotation Hub configurations have been externalized in the file **catch-config.properties** (case sensitive), which content will look similar to the following:
 
